@@ -1,0 +1,23 @@
+{
+  "name": "sunhouse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env Backend/server.js",
+    "db:init": "node --env-file-if-exists=.env Backend/init.js",
+    "test": "node --env-file-if-exists=.env --test tests/*.test.js",
+    "backup": "node --env-file-if-exists=.env Backend/backup.js",
+    "db:config": "node Backend/configure.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^8.3.1",
+    "mssql": "^12.8.9",
+    "zod": "^4.6.7"
+  }
+}

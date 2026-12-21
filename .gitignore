@@ -1,0 +1,21 @@
+# Thư viện Node.js
+node_modules/
+
+# Thông tin kết nối database
+.env
+.env.*
+!.env.example
+
+# File database và sao lưu
+*.bak
+*.mdf
+*.ldf
+
+# Nhật ký
+*.log
+npm-debug.log*
+
+# Cấu hình máy cá nhân
+.vscode/
+.DS_Store
+Thumbs.db
